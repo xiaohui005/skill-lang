@@ -1,0 +1,11 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: mall-wallet-service
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/mall_wallet
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
