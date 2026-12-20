@@ -9,7 +9,7 @@ description: 发布到测试、预发或生产环境并亲自盯到落地：发�
 
 开始前必读：
 - `./conventions/habits.md`
-- 模型角色按 `./conventions/model-routing.md`：发布核对与探针轮询全程使用 `standard-coder` 或 `scout`，不启用旗舰高推理模型。**若当前处于重推理模型（Opus 5.5 / Gemini 4 Neon high），在首次汇报或确认范围顶部必附 1 行切换轻模型提示**（不单开审批轮）。
+- 模型角色按 `./conventions/model-routing.md`：发布核对与探针轮询全程使用 `standard-coder` 或 `scout`，不启用旗舰高推理模型。**若当前处于重推理模型（Opus 5.5 / GPT-6.3-Astra / Gemini 4 Neon high / Carbon high），在首次汇报或确认范围顶部首行必附 1 行切换轻模型提示**（不单开审批轮）。
 - **读取目标项目发布机制**（按优先级）：
   1. 工作区或仓库内的发布手册（如 `.agents/release-runbook.md`、`ci/README.md`、`CLAUDE.md` / `AGENTS.md` 发布章节）；
   2. 目标仓库的真实 CI 定义（`.gitlab-ci.yml`、`.github/workflows/*`）；
