@@ -33,11 +33,11 @@ SQL 字段清单或 UI 组件实现。
 
 「三层事实对应关系」—— 同一份业务现实通常在文档里分三层呈现，各归各位，互引不复述：
 
-| 事实层次 | 归属表 | 例子（工会主账号绑定） |
+| 事实层次 | 归属表 | 例子（组织主账号绑定） |
 |---|---|---|
-| 业务流程（运行时编排） | 各相关 surface §Business Workflows（含跨端链路引用） | "工会主账号绑定" 流程在 backend.md §Business Workflows 写本端段 |
-| 状态机（状态值 + 推进规则） | 主 surface §State Machines（通常 data.md） | `guilds.primary_account_id` 状态机定义在 data.md |
-| 数据 owner（表所有权） | 主 surface §Data / State Ownership（通常 data.md） | `users` / `accounts` / `guilds` owner = core rpc，定义在 data.md |
+| 业务流程（运行时编排） | 各相关 surface §Business Workflows（含跨端链路引用） | "组织主账号绑定" 流程在 backend.md §Business Workflows 写本端段 |
+| 状态机（状态值 + 推进规则） | 主 surface §State Machines（通常 data.md） | `orgs.primary_account_id` 状态机定义在 data.md |
+| 数据 owner（表所有权） | 主 surface §Data / State Ownership（通常 data.md） | `users` / `accounts` / `orgs` owner = core service，定义在 data.md |
 
 填表时先判断本条事实属于哪一层，再判断本 surface 是不是该层的主 surface；不要把三层混在同一个表里。
 

@@ -26,9 +26,9 @@
 | 检查项 | 通过条件 |
 |---|---|
 | i18n 契约 | 界面可见文案无硬编码；数字/货币/日期使用 `Intl` 或既定工具；若启用后台词条同步机制，未违规改写已有非空 Key 文案 |
-| 响应式与主题 | 遵循项目唯一断点体系与 `useMediaQuery`，无 `User-Agent` 双套逻辑；使用语义化 CSS/Tailwind Token，浅色/暗黑模式及移动端视口无溢出 |
+| 响应式、主题与构建几何 | 遵循项目唯一断点体系与 `useMediaQuery`，无 `User-Agent` 双套逻辑；使用语义化 CSS/Tailwind Token，修改尺寸/定位/主题后基于生产 `build` 产物实测计算几何（如 `getBoundingClientRect()`）无溢出或遮挡 |
 | 图表按需与尺寸 | ECharts 从 `echarts/core` 按需引入并独立分包，未在首页拉入全量图表；容器具备确定尺寸或 `min-w-0 min-h-0` |
-| 输入法（IME）兼容 | 带格式化、截断或快捷回车的输入组件在 `isComposing` 期间不破坏中文/日文组合输入与光标位置 |
+| 输入法（IME）与富文本兼容 | `contenteditable` 或带格式化、截断、快捷回车的受控输入组件在真实 `compositionstart` → `compositionend`（`isComposing`）期间不丢字、不破坏组合输入与光标位置 |
 | 埋点隐私 | 第三方埋点仅通过受控封装上报白名单属性；无 Token、手机号、邮箱、验证码、完整财务敏感值或原始后端错误堆栈 |
 | 注释与门禁 | 新增领域模型、单位语义、Store 与公共 API 含清晰中文注释；共享逻辑与计算规则已补 Vitest 单测；全量门禁（Format/Lint/Typecheck/Test/Build）通过 |
 

@@ -56,9 +56,11 @@
 - [ ] valueEnum 完整覆盖所有枚举值（key 类型 number vs string 与数据匹配）
 - [ ] 列表页 ProTable 配置了 `rowKey`
 
-### 代码质量
+### 代码质量与交互几何
 - [ ] 无未处理的 Promise（缺 `.catch` 或 `try/catch`）
 - [ ] 清理了 `console.log` 调试语句
+- [ ] 涉及 `contenteditable` / 富文本 / 格式化受控输入时，已在真实 IME `compositionstart` → `compositionend` 事件流下验证不丢字、不乱光标
+- [ ] 修改布局尺寸、固定列/弹层定位或主题样式后，已基于生产 `build` 产物实测关键容器计算几何（如 `getBoundingClientRect()` 无溢出或遮挡）
 
 ---
 

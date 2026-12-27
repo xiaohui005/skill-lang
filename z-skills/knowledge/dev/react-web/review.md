@@ -51,10 +51,12 @@
 - [ ] 首屏图片是否加了 `priority` prop
 - [ ] 字体是否使用 `next/font`（而非 CSS `@import`）
 
-### 设计实现
+### 设计实现与真实交互几何
 
 - [ ] 有 Figma 设计稿的页面：颜色/字体/间距是否使用 CSS 变量（而非硬编码 hex/px）
 - [ ] 自行设计的页面：是否避免了"AI 感"组合（Inter + 蓝色按钮 + 紫色渐变）
+- [ ] 涉及 `contenteditable` / 富文本 / 格式化受控输入时，是否在真实 `compositionstart` → `compositionend`（IME 组合输入）事件流下验证不丢字、不乱光标
+- [ ] 修改尺寸、定位、弹层或主题 Token 后，是否基于生产 `build` 产物在真实视口下核验过计算几何（如 `getBoundingClientRect()` 无溢出、裁切或错位）
 
 ### 代码质量
 
